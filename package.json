@@ -1,0 +1,1 @@
+{\n  "name": "infraquest-backend",\n  "version": "1.0.0",\n  "description": "Backend for Infraquest project",\n  "main": "index.js",\n  "scripts": {\n    "test": "echo 'Error: no test specified' && exit 1"\n  },\n  "keywords": [],\n  "author": "kaiogagarin",\n  "license": "ISC",\n  "dependencies": {}\n}
